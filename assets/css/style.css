@@ -6,7 +6,7 @@
   --line: #e4e4df;
   --accent: #1f4e79;
   --accent-soft: #eaf1f8;
-  --maxw: 780px;
+  --maxw: 1024px;
   --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
   --sans: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 }
@@ -124,8 +124,8 @@ ul.clean li { margin: .3rem 0; }
 .pub-links a { font-size: .8rem; padding: .05rem .55rem; border: 1px solid var(--line); border-radius: 4px; }
 
 /* CV timeline */
-.cv-row { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; margin-bottom: .9rem; }
-.cv-row .when { color: var(--muted); font-size: .93rem; }
+.cv-row { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; margin-bottom: .9rem; }
+.cv-row .when { color: var(--muted); font-size: .93rem; white-space: nowrap; }
 
 .note { color: var(--muted); font-size: .9rem; }
 
